@@ -1,16 +1,8 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 13:18+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Language sr-Latn\n"
-"Language: sr-Latn\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 13:18+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Language sr-Latn\nLanguage: sr-Latn\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "%s key imported!"
-msgstr "%с кључ је увезен!"
+msgstr "%s кључ је увезен!"
 
 msgid "Activate/Deactivate ELCINEMA"
 msgstr "Активирајте/деактивирајте ЕЛЦИНЕМА"
@@ -130,7 +122,7 @@ msgid "Configure the delay time (in minutes) before starting the automatic poste
 msgstr "Конфигуришите време кашњења (у минутама) пре него што започнете аутоматско преузимање постера"
 
 msgid "Customization tool for %s Skin"
-msgstr "Алат за прилагођавање %с коже"
+msgstr "Алат за прилагођавање %s коже"
 
 msgid "Dark Green"
 msgstr "Тамно зелена"
@@ -406,10 +398,10 @@ msgid "TMDB Only"
 msgstr "Само ТМДБ"
 
 msgid "The file %s is empty."
-msgstr "Датотека %с је празна."
+msgstr "Датотека %s је празна."
 
 msgid "The file %s was not found."
-msgstr "Датотека %с није пронађена."
+msgstr "Датотека %s није пронађена."
 
 msgid "This operation enable the display of rating stars for events, based on the selected rating source."
 msgstr "Ова операција омогућава приказ оцена звездица за догађаје, на основу изабраног извора оцењивања."

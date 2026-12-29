@@ -1,16 +1,8 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 13:19+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Tatar\n"
-"Language: tt\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 13:19+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Tatar\nLanguage: tt\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "%s key imported!"
-msgstr "% s ачкыч кертелгән!"
+msgstr "%s ачкыч кертелгән!"
 
 msgid "Activate/Deactivate ELCINEMA"
 msgstr "ELCINEMAны активлаштыру / туктату"
@@ -130,7 +122,7 @@ msgid "Configure the delay time (in minutes) before starting the automatic poste
 msgstr "Плакатны автоматик йөкләү башланганчы тоткарлану вакытын (минутларда) конфигурацияләгез"
 
 msgid "Customization tool for %s Skin"
-msgstr "% S тире өчен көйләү коралы"
+msgstr "%s тире өчен көйләү коралы"
 
 msgid "Dark Green"
 msgstr "Кара яшел"
@@ -214,7 +206,7 @@ msgid "File Commander - Addon"
 msgstr "Файл командиры - Аддон"
 
 msgid "File {} not found or empty"
-msgstr "File} файл табылмады яки буш түгел"
+msgstr ""
 
 msgid "Green"
 msgstr "Яшел"
@@ -226,7 +218,7 @@ msgid "HandelGotD"
 msgstr ""
 
 msgid "Import key {0} from {1}?"
-msgstr "Key 0 key ачкычын {1 importтан импортлагыз?"
+msgstr ""
 
 msgid "Info..."
 msgstr "Мәгълүмат ..."
@@ -274,7 +266,7 @@ msgid "KhalidArtboldRegular"
 msgstr "HalidArtboldRegular"
 
 msgid "Load from /tmp/{}key.txt"
-msgstr "/Tmp/atial }key.txt-тан йөкләү"
+msgstr ""
 
 msgid "Local build ({}) is newer than server build ({})."
 msgstr "Localирле төзү ({}) сервер төзүдән ({}) яңарак."
@@ -406,10 +398,10 @@ msgid "TMDB Only"
 msgstr "ТМДБ гына"
 
 msgid "The file %s is empty."
-msgstr "% S файл буш."
+msgstr "%s файл буш."
 
 msgid "The file %s was not found."
-msgstr "% S файл табылмады."
+msgstr "%s файл табылмады."
 
 msgid "This operation enable the display of rating stars for events, based on the selected rating source."
 msgstr "Бу операция сайланган рейтинг чыганагына нигезләнеп вакыйгалар өчен рейтинг йолдызларын күрсәтергә мөмкинлек бирә."

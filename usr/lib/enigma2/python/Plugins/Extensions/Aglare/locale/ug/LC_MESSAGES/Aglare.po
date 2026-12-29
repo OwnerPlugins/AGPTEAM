@@ -1,16 +1,8 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 13:19+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Uighur\n"
-"Language: ug\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 13:19+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Uighur\nLanguage: ug\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "%s key imported!"
-msgstr "% s ئاچقۇچ ئىمپورت قىلىندى!"
+msgstr "%s ئاچقۇچ ئىمپورت قىلىندى!"
 
 msgid "Activate/Deactivate ELCINEMA"
 msgstr "ELCINEMA نى قوزغىتىش / ئاكتىپلاش"
@@ -130,7 +122,7 @@ msgid "Configure the delay time (in minutes) before starting the automatic poste
 msgstr "ئاپتوماتىك ئېلان چۈشۈرۈشنى باشلاشتىن بۇرۇن كېچىكىش ۋاقتىنى (بىر نەچچە مىنۇتتا) تەڭشەڭ"
 
 msgid "Customization tool for %s Skin"
-msgstr "% S تېرىنى خاسلاشتۇرۇش قورالى"
+msgstr "%s تېرىنى خاسلاشتۇرۇش قورالى"
 
 msgid "Dark Green"
 msgstr "قېنىق يېشىل"
@@ -214,7 +206,7 @@ msgid "File Commander - Addon"
 msgstr "ھۆججەت قوماندانى - Addon"
 
 msgid "File {} not found or empty"
-msgstr "ھۆججەت found found تېپىلمىدى ياكى قۇرۇق"
+msgstr ""
 
 msgid "Green"
 msgstr "يېشىل"
@@ -274,7 +266,7 @@ msgid "KhalidArtboldRegular"
 msgstr ""
 
 msgid "Load from /tmp/{}key.txt"
-msgstr "/Tmp/atial }key.txt دىن يۈكلەڭ"
+msgstr ""
 
 msgid "Local build ({}) is newer than server build ({})."
 msgstr "يەرلىك قۇرۇش ({}) مۇلازىمېتىر قۇرۇش ({}) دىن يېڭى."
@@ -310,7 +302,7 @@ msgid "Off"
 msgstr ""
 
 msgid "Personal API key for {}"
-msgstr "IP} ئۈچۈن شەخسىي API ئاچقۇچى"
+msgstr ""
 
 msgid "Please enter a valid city name."
 msgstr "ئىناۋەتلىك شەھەر نامىنى كىرگۈزۈڭ."
@@ -406,10 +398,10 @@ msgid "TMDB Only"
 msgstr "پەقەت TMDB"
 
 msgid "The file %s is empty."
-msgstr "% S ھۆججىتى قۇرۇق."
+msgstr "%s ھۆججىتى قۇرۇق."
 
 msgid "The file %s was not found."
-msgstr "% S ھۆججىتى تېپىلمىدى."
+msgstr "%s ھۆججىتى تېپىلمىدى."
 
 msgid "This operation enable the display of rating stars for events, based on the selected rating source."
 msgstr "بۇ مەشغۇلات تاللانغان باھا مەنبەسىگە ئاساسەن ۋەقەلەرگە باھا يۇلتۇزلىرىنى كۆرسىتەلەيدۇ."

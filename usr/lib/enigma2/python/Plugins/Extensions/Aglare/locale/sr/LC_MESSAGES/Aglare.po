@@ -13,7 +13,7 @@ msgstr ""
 "X-Generator: Poedit 3.5\n"
 
 msgid "%s key imported!"
-msgstr "%с кључ је увезен!"
+msgstr "%s кључ је увезен!"
 
 msgid "Activate/Deactivate ELCINEMA"
 msgstr "Активирајте/деактивирајте ЕЛЦИНЕМА"
@@ -432,7 +432,7 @@ msgid "The file %s is empty."
 msgstr "TMDB ApiKey je prazan!"
 
 msgid "The file %s was not found."
-msgstr "Датотека %с није пронађена."
+msgstr "Датотека %s није пронађена."
 
 msgid "This operation enable the display of rating stars for events, based on the selected rating source."
 msgstr "Ова операција омогућава приказ оцена звездица за догађаје, на основу изабраног извора оцењивања."

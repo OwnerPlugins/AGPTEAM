@@ -1,16 +1,8 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 13:18+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Turkmen\n"
-"Language: tk\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 13:18+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Turkmen\nLanguage: tk\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "%s key imported!"
-msgstr "% s açary import edildi!"
+msgstr "%s açary import edildi!"
 
 msgid "Activate/Deactivate ELCINEMA"
 msgstr "ELCINEMA-ny işjeňleşdirmek / öçürmek"
@@ -130,7 +122,7 @@ msgid "Configure the delay time (in minutes) before starting the automatic poste
 msgstr "Awtomatiki afişany göçürip almazdan ozal gijikdirme wagtyny (birnäçe minutda) düzüň"
 
 msgid "Customization tool for %s Skin"
-msgstr "% S deri üçin özleşdirme guraly"
+msgstr "%s deri üçin özleşdirme guraly"
 
 msgid "Dark Green"
 msgstr "Gök ýaşyl"
@@ -214,7 +206,7 @@ msgid "File Commander - Addon"
 msgstr "Faýl serkerdesi - Addon"
 
 msgid "File {} not found or empty"
-msgstr "Faýl found found tapylmady ýa-da boş"
+msgstr ""
 
 msgid "Green"
 msgstr "Greenaşyl"
@@ -226,7 +218,7 @@ msgid "HandelGotD"
 msgstr ""
 
 msgid "Import key {0} from {1}?"
-msgstr "Key 0 key açary {1} -den import ediň?"
+msgstr ""
 
 msgid "Info..."
 msgstr "Maglumat ..."
@@ -274,7 +266,7 @@ msgid "KhalidArtboldRegular"
 msgstr "HalidArtboldRegular"
 
 msgid "Load from /tmp/{}key.txt"
-msgstr "/Tmp/atial} key.txt-den ýükläň"
+msgstr ""
 
 msgid "Local build ({}) is newer than server build ({})."
 msgstr "Builderli gurluş ({}) serwer gurluşyndan ({}) has täze."
@@ -406,10 +398,10 @@ msgid "TMDB Only"
 msgstr "Diňe TMDB"
 
 msgid "The file %s is empty."
-msgstr "% S faýly boş."
+msgstr "%s faýly boş."
 
 msgid "The file %s was not found."
-msgstr "% S faýly tapylmady"
+msgstr "%s faýly tapylmady"
 
 msgid "This operation enable the display of rating stars for events, based on the selected rating source."
 msgstr "Bu amal, saýlanan reýting çeşmesine esaslanyp, wakalar üçin reýting ýyldyzlaryny görkezmäge mümkinçilik berýär."
