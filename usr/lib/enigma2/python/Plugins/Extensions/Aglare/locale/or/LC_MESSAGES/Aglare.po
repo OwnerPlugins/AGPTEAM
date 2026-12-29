@@ -1,16 +1,8 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 13:18+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Oriya <translation-team-or@lists.sourceforge.net>\n"
-"Language: or\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 13:18+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Oriya <translation-team-or@lists.sourceforge.net>\nLanguage: or\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "%s key imported!"
-msgstr "% s କି ଆମଦାନୀ ହୋଇଛି!"
+msgstr "%s କି ଆମଦାନୀ ହୋଇଛି!"
 
 msgid "Activate/Deactivate ELCINEMA"
 msgstr "ELCINEMA କୁ ସକ୍ରିୟ / ନିଷ୍କ୍ରିୟ କରନ୍ତୁ |"
@@ -28,7 +20,7 @@ msgid "Activate/Deactivate PROGRAMMETV"
 msgstr "PROGRAMMETV କୁ ସକ୍ରିୟ / ନିଷ୍କ୍ରିୟ କରନ୍ତୁ |"
 
 msgid "Activate/Deactivate {}"
-msgstr "Active} ସକ୍ରିୟ / ନିଷ୍କ୍ରିୟ କରନ୍ତୁ |"
+msgstr ""
 
 msgid "Add"
 msgstr "ଯୋଡନ୍ତୁ |"
@@ -130,7 +122,7 @@ msgid "Configure the delay time (in minutes) before starting the automatic poste
 msgstr "ସ୍ୱୟଂଚାଳିତ ପୋଷ୍ଟର ଡାଉନଲୋଡ୍ ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ବିଳମ୍ବ ସମୟ (ମିନିଟ୍ରେ) ବିନ୍ୟାସ କରନ୍ତୁ |"
 
 msgid "Customization tool for %s Skin"
-msgstr "% S ଚର୍ମ ପାଇଁ କଷ୍ଟମାଇଜେସନ୍ ଉପକରଣ |"
+msgstr "%s ଚର୍ମ ପାଇଁ କଷ୍ଟମାଇଜେସନ୍ ଉପକରଣ |"
 
 msgid "Dark Green"
 msgstr "ଗା Green ସବୁଜ |"
@@ -214,7 +206,7 @@ msgid "File Commander - Addon"
 msgstr "ଫାଇଲ୍ କମାଣ୍ଡର - ଆଡନ୍ |"
 
 msgid "File {} not found or empty"
-msgstr "ଫାଇଲ୍ found found ମିଳିଲା ନାହିଁ କିମ୍ବା ଖାଲି ନାହିଁ |"
+msgstr ""
 
 msgid "Green"
 msgstr "ସବୁଜ"
@@ -226,7 +218,7 @@ msgid "HandelGotD"
 msgstr ""
 
 msgid "Import key {0} from {1}?"
-msgstr "Key 1 from ରୁ key 0 import ଆମଦାନୀ କରନ୍ତୁ?"
+msgstr ""
 
 msgid "Info..."
 msgstr "ସୂଚନା ..."
@@ -274,7 +266,7 @@ msgid "KhalidArtboldRegular"
 msgstr "ଖାଲିଦ ଆର୍ଟବୋଲ୍ଡ ରେଗୁଲାର୍ |"
 
 msgid "Load from /tmp/{}key.txt"
-msgstr "/Tmp/atial} key.txt ରୁ ଲୋଡ୍ କରନ୍ତୁ |"
+msgstr ""
 
 msgid "Local build ({}) is newer than server build ({})."
 msgstr "ସର୍ଭର ବିଲ୍ଡ ({}) ଅପେକ୍ଷା ସ୍ଥାନୀୟ ବିଲ୍ଡ ({}) ନୂତନ ଅଟେ |"
@@ -406,10 +398,10 @@ msgid "TMDB Only"
 msgstr "କେବଳ TMDB |"
 
 msgid "The file %s is empty."
-msgstr "% S ଫାଇଲ୍ ଖାଲି ଅଛି |"
+msgstr "%s ଫାଇଲ୍ ଖାଲି ଅଛି |"
 
 msgid "The file %s was not found."
-msgstr "% S ଫାଇଲ୍ ମିଳିଲା ନାହିଁ |"
+msgstr "%s ଫାଇଲ୍ ମିଳିଲା ନାହିଁ |"
 
 msgid "This operation enable the display of rating stars for events, based on the selected rating source."
 msgstr "ମନୋନୀତ ରେଟିଂ ଉତ୍ସ ଉପରେ ଆଧାର କରି ଏହି ଅପରେସନ୍ ଇଭେଣ୍ଟଗୁଡିକ ପାଇଁ ରେଟିଂ ଷ୍ଟାରଗୁଡିକର ପ୍ରଦର୍ଶନକୁ ସକ୍ଷମ କରିଥାଏ |"

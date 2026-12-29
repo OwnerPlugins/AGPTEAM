@@ -1,14 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 13:18+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Dutch <vertaling@vrijschrift.org>\n"
-"Language: nl\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 13:18+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Dutch <vertaling@vrijschrift.org>\nLanguage: nl\nPlural-Forms: nplurals=2; plural=(n != 1);\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "%s key imported!"
 msgstr "%s sleutel geïmporteerd!"
@@ -53,7 +44,7 @@ msgid "Automatically fetch posters for favorite events based on EPG"
 msgstr "Haal automatisch posters op voor favoriete evenementen op basis van EPG"
 
 msgid "Back"
-msgstr "Rug"
+msgstr "Terug"
 
 msgid "Backdrop"
 msgstr "Achtergrond"
@@ -209,7 +200,7 @@ msgid "EventView_NO_Posters"
 msgstr ""
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "File Commander - Addon"
 msgstr "Bestandscommandant - Add-on"
@@ -338,7 +329,7 @@ msgid "Restart GUI now?"
 msgstr "GUI nu opnieuw opstarten?"
 
 msgid "Save"
-msgstr "Redden"
+msgstr "Opslaan"
 
 msgid "Search Code"
 msgstr "Zoekcode"

@@ -67,7 +67,7 @@ msgid "Backdrop download error: {}"
 msgstr "Errore di download dello sfondo: {}"
 
 msgid "BebasNeue"
-msgstr "FreeNeue"
+msgstr "BebasNeue"
 
 msgid "Black"
 msgstr "Nero"
@@ -82,7 +82,7 @@ msgid "CD"
 msgstr ""
 
 msgid "Cancel"
-msgstr "Cancellare"
+msgstr "Annulla"
 
 msgid "ChannelSelection Style:"
 msgstr "Stile di selezione del canale:"
@@ -145,7 +145,7 @@ msgid "Default"
 msgstr "Predefinito"
 
 msgid "Del Line"
-msgstr "Della Linea"
+msgstr "Elimina linea"
 
 msgid "Delete"
 msgstr "Eliminare"
@@ -214,7 +214,7 @@ msgid "EventView_NO_Posters"
 msgstr "EventView_NO_Poster"
 
 msgid "Exit"
-msgstr "Uscita"
+msgstr "Esci"
 
 msgid "File Commander - Addon"
 msgstr "File Commander - Componente aggiuntivo"
@@ -266,7 +266,7 @@ msgid "Infobar_Weather"
 msgstr "Barra informazioni_Meteo"
 
 msgid "Ins Line"
-msgstr "Linea Ins"
+msgstr "Inserisci linea"
 
 msgid "Installing updates..."
 msgstr "Installazione aggiornamenti..."
@@ -388,7 +388,7 @@ msgid "Show poster from movie in local folder"
 msgstr "Mostra il poster del film nella cartella locale"
 
 msgid "Skin Style:"
-msgstr "Stile della pelle:"
+msgstr "Stile della skin:"
 
 msgid "Start downloading backdrop immediately"
 msgstr "Inizia subito a scaricare lo sfondo"

@@ -117,8 +117,6 @@ msgstr "Αναζήτηση κωδικού"
 msgid "Location code"
 msgstr "Κωδικός τοποθεσίας"
 
-#: addons/WeatherSearch.py:272
-
 #: addons/WeatherSearch.py:284 addons/WeatherSearch.py:296
 msgid "Please enter a valid city name."
 msgstr "Παρακαλώ εισάγετε ένα έγκυρο όνομα πόλης."
@@ -416,25 +414,17 @@ msgstr ""
 msgid "Enable Rating Star:"
 msgstr ""
 
-#: plugin.py:307
-
 #: plugin.py:308
 msgid "Enable Parental Icons:"
 msgstr ""
-
-#: plugin.py:308
 
 #: plugin.py:309
 msgid "Enable Display InfoEvents:"
 msgstr ""
 
-#: plugin.py:309
-
 #: plugin.py:310
 msgid "Enable Display Genre icons:"
 msgstr ""
-
-#: plugin.py:310
 
 #: plugin.py:311
 msgid "Enable Display XMC Poster:"
@@ -484,8 +474,6 @@ msgstr ""
 msgid "Activate/Deactivate PROGRAMMETV"
 msgstr ""
 
-#: plugin.py:345
-
 #: plugin.py:346
 #, fuzzy
 #| msgid "Download in progress..."
@@ -508,8 +496,6 @@ msgstr ""
 msgid "Set Time our - minute for Poster download"
 msgstr ""
 
-#: plugin.py:349 plugin.py:353
-
 #: plugin.py:350
 msgid "Download now backdrop"
 msgstr ""
@@ -530,26 +516,9 @@ msgstr ""
 msgid "Set Time our - minute for Backdrop download"
 msgstr ""
 
-#: plugin.py:364
-#, fuzzy
-#| msgid ""
-#| "[Checkskin] This operation checks if the skin has its components (is not "
-#| "sure)..\n"
-#| "Do you really want to continue?"
-
-#: plugin.py:427
-#, python-brace-format
-
 #: plugin.py:430
 msgid "Setup Aglare Skin Info"
 msgstr ""
-
-#: plugin.py:436
-#, fuzzy
-#| msgid ""
-#| "[Checkskin] This operation checks if the skin has its components (is not "
-#| "sure)..\n"
-#| "Do you really want to continue?"
 
 #: plugin.py:445
 msgid "All png are removed from folder!"
@@ -563,10 +532,6 @@ msgstr "Πληροφορίες..."
 msgid "No active providers enabled"
 msgstr ""
 
-#: plugin.py:500 plugin.py:559
-
-#: plugin.py:507
-
 #: plugin.py:519 plugin.py:578
 #, python-brace-format
 msgid "Error: {}"
@@ -576,8 +541,6 @@ msgstr ""
 #, python-brace-format
 msgid "Poster download error: {}"
 msgstr ""
-
-#: plugin.py:566
 
 #: plugin.py:587
 #, python-brace-format
@@ -621,22 +584,15 @@ msgstr ""
 msgid "Error by processing the skin file: {}"
 msgstr ""
 
-#: plugin.py:797
-
 #: plugin.py:800 plugin.py:932
 msgid "Restart GUI now?"
 msgstr "Να γίνει επανεκκίνηση του γραφικού περιβάλλοντος τώρα;"
-
-#: plugin.py:813
 
 #: plugin.py:845
 #, fuzzy, python-brace-format
 #| msgid "You have the current version Aglare!"
 msgid "You already have the latest version ({})."
 msgstr "Έχετε την τρέχουσα έκδοση του Aglare!"
-
-#: plugin.py:853
-#, python-brace-format
 
 #: plugin.py:861
 #, python-brace-format
@@ -658,17 +614,9 @@ msgstr "Γίνεται λήψη του Aglare..."
 msgid "Installing updates..."
 msgstr "Εγκατάσταση ενημερώσεων!"
 
-#: plugin.py:929
-#, fuzzy
-#| msgid ""
-#| "Aglare update was done!!!\n"
-#| "Do you want to restart the GUI now?"
-
 #: plugin.py:934
 msgid "Update package not found!"
 msgstr ""
-
-#: plugin.py:937
 
 #: plugin.py:942
 msgid "Error downloading files!"

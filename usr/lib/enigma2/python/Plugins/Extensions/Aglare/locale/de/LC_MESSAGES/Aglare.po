@@ -85,7 +85,7 @@ msgid "CD"
 msgstr ""
 
 msgid "Cancel"
-msgstr "Stornieren"
+msgstr "Abbrechen"
 
 msgid "ChannelSelection Style:"
 msgstr "Kanalauswahlstil:"
@@ -217,7 +217,7 @@ msgid "EventView_NO_Posters"
 msgstr ""
 
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 msgid "File Commander - Addon"
 msgstr "File Commander – Add-on"

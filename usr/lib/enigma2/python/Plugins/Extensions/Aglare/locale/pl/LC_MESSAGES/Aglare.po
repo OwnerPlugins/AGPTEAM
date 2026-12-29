@@ -59,7 +59,7 @@ msgid "Automatically fetch posters for favorite events based on EPG"
 msgstr "Automatycznie pobieraj plakaty z ulubionych wydarzeń w oparciu o EPG"
 
 msgid "Back"
-msgstr "Z powrotem"
+msgstr "Wstecz"
 
 msgid "Backdrop"
 msgstr "Zasłona"
@@ -215,7 +215,7 @@ msgid "EventView_NO_Posters"
 msgstr ""
 
 msgid "Exit"
-msgstr "Wyjście"
+msgstr "Wyjdź"
 
 msgid "File Commander - Addon"
 msgstr "Dowódca plików - dodatek"
@@ -346,7 +346,7 @@ msgid "Restart GUI now?"
 msgstr "Zrestartować GUI teraz?"
 
 msgid "Save"
-msgstr "Ratować"
+msgstr "Zapisz"
 
 msgid "Search Code"
 msgstr "Szukaj kodu"
